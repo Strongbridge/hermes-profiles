@@ -25,15 +25,15 @@
       "schedule_display": "every day at 8am",
       "repeat": {
         "times": null,
-        "completed": 11
+        "completed": 12
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-17T10:50:45.886006-05:00",
-      "next_run_at": "2026-11-29T08:00:00-05:00",
-      "last_run_at": "2026-11-28T08:03:13.363038-05:00",
+      "next_run_at": "2026-11-30T08:00:00-05:00",
+      "last_run_at": "2026-11-29T08:02:44.432342-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -54,14 +54,14 @@
       "attach_to_session": true,
       "timezone": "America/New_York",
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T08:00:00-05:00",
-        "dispatched_at": "2026-11-28T08:00:53.592864-05:00",
+        "scheduled_at": "2026-11-29T08:00:00-05:00",
+        "dispatched_at": "2026-11-29T08:00:53.595043-05:00",
         "lateness_seconds": 53.6,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "41c0d20a43e34b0ba2399a4bb5448322"
+        "f1d27e94447e47ac9c3da36dc5d40740"
       ]
     },
     {
@@ -129,5 +129,5 @@
       ]
     }
   ],
-  "updated_at": "2026-11-28T08:03:26.000972-05:00"
+  "updated_at": "2026-11-29T08:02:59.408966-05:00"
 }
