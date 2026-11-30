@@ -25,15 +25,15 @@
       "schedule_display": "every weekday at 8am",
       "repeat": {
         "times": null,
-        "completed": 51
+        "completed": 52
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T07:09:58.224598-04:00",
-      "next_run_at": "2026-11-30T08:00:00-05:00",
-      "last_run_at": "2026-11-27T08:07:59.701197-05:00",
+      "next_run_at": "2026-12-01T08:00:00-05:00",
+      "last_run_at": "2026-11-30T08:11:33.802938-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -51,9 +51,9 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T08:00:00-05:00",
-        "dispatched_at": "2026-11-27T08:00:55.043340-05:00",
-        "lateness_seconds": 55.0,
+        "scheduled_at": "2026-11-30T08:00:00-05:00",
+        "dispatched_at": "2026-11-30T08:00:54.028292-05:00",
+        "lateness_seconds": 54.0,
         "kind": "on_time"
       },
       "fire_claim": null,
@@ -62,7 +62,7 @@
         "detail": "RuntimeError: No access token found for Nous Portal login. Run `hermes -p pm model` to re-authenticate."
       },
       "canonical_completions": [
-        "b10ed9f7ca3c4bb1a0fccf0cb3ef55a1"
+        "0595e012e1574c21a7655e455663a483"
       ]
     },
     {
@@ -90,15 +90,15 @@
       "schedule_display": "every weekday at 12:30pm",
       "repeat": {
         "times": null,
-        "completed": 51
+        "completed": 52
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T07:10:02.286452-04:00",
-      "next_run_at": "2026-11-30T12:30:00-05:00",
-      "last_run_at": "2026-11-27T12:45:17.957905-05:00",
+      "next_run_at": "2026-12-01T12:30:00-05:00",
+      "last_run_at": "2026-11-30T12:42:03.585331-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -116,9 +116,9 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T12:30:00-05:00",
-        "dispatched_at": "2026-11-27T12:30:54.324330-05:00",
-        "lateness_seconds": 54.3,
+        "scheduled_at": "2026-11-30T12:30:00-05:00",
+        "dispatched_at": "2026-11-30T12:30:53.723095-05:00",
+        "lateness_seconds": 53.7,
         "kind": "on_time"
       },
       "fire_claim": null,
@@ -127,7 +127,7 @@
         "detail": "RuntimeError: HTTP 404: Couldn't find that, sorry."
       },
       "canonical_completions": [
-        "0a854e044b48400aac42e825b5af6bb7"
+        "4deb46dbe6234181a0453f567e588b1d"
       ]
     },
     {
@@ -261,5 +261,5 @@
       ]
     }
   ],
-  "updated_at": "2026-11-27T16:45:44.231957-05:00"
+  "updated_at": "2026-11-30T12:42:05.892790-05:00"
 }

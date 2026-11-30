@@ -22,14 +22,14 @@
     "first_seen_at": null,
     "last_patched_at": "2026-11-03T17:11:26.658080+00:00",
     "last_reused_patch_generation": 1,
-    "last_used_at": "2026-11-18T14:11:41.733484+00:00",
-    "last_viewed_at": "2026-11-18T14:11:41.700021+00:00",
+    "last_used_at": "2026-11-30T13:34:07.497836+00:00",
+    "last_viewed_at": "2026-11-30T13:34:07.436707+00:00",
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
     "state": "active",
-    "use_count": 3,
-    "view_count": 3
+    "use_count": 4,
+    "view_count": 4
   },
   "hermes-agent": {
     "archived_at": null,
@@ -86,13 +86,13 @@
     "first_seen_at": null,
     "last_patched_at": "2026-11-20T14:05:02.725378+00:00",
     "last_reused_patch_generation": 2,
-    "last_used_at": "2026-11-23T13:01:04.914520+00:00",
+    "last_used_at": "2026-11-30T13:01:03.010751+00:00",
     "last_viewed_at": "2026-11-20T14:04:54.629949+00:00",
     "patch_count": 2,
     "patch_generation": 2,
     "pinned": false,
     "state": "active",
-    "use_count": 6,
+    "use_count": 7,
     "view_count": 2
   },
   "strongbridge-policy-creator": {
@@ -118,13 +118,13 @@
     "first_seen_at": null,
     "last_patched_at": "2026-11-25T16:14:54.188061+00:00",
     "last_reused_patch_generation": 5,
-    "last_used_at": "2026-11-29T13:31:13.261817+00:00",
-    "last_viewed_at": "2026-11-29T13:31:13.203108+00:00",
+    "last_used_at": "2026-11-30T14:01:23.354247+00:00",
+    "last_viewed_at": "2026-11-30T13:31:09.520186+00:00",
     "patch_count": 5,
     "patch_generation": 5,
     "pinned": false,
     "state": "active",
-    "use_count": 41,
-    "view_count": 34
+    "use_count": 43,
+    "view_count": 35
   }
 }
