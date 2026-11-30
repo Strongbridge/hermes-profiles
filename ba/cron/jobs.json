@@ -25,15 +25,15 @@
       "schedule_display": "weekdays at 5pm",
       "repeat": {
         "times": null,
-        "completed": 6
+        "completed": 7
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-20T10:07:23.675418-05:00",
-      "next_run_at": "2026-11-30T17:00:00-05:00",
-      "last_run_at": "2026-11-27T17:02:56.271951-05:00",
+      "next_run_at": "2026-12-01T17:00:00-05:00",
+      "last_run_at": "2026-11-30T17:12:13.060394-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -52,16 +52,16 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T17:00:00-05:00",
-        "dispatched_at": "2026-11-27T17:00:53.756653-05:00",
-        "lateness_seconds": 53.8,
+        "scheduled_at": "2026-11-30T17:00:00-05:00",
+        "dispatched_at": "2026-11-30T17:00:53.381959-05:00",
+        "lateness_seconds": 53.4,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "ead8d7ae8d6b441d84d9760ff7c2def4"
+        "f8729972ec254ec194ab742ccb2594b0"
       ]
     }
   ],
-  "updated_at": "2026-11-27T17:02:56.347530-05:00"
+  "updated_at": "2026-11-30T17:12:13.085210-05:00"
 }
