@@ -25,15 +25,15 @@
       "schedule_display": "every day at 8am",
       "repeat": {
         "times": null,
-        "completed": 13
+        "completed": 14
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-17T10:50:45.886006-05:00",
-      "next_run_at": "2026-12-01T08:00:00-05:00",
-      "last_run_at": "2026-11-30T08:04:23.201685-05:00",
+      "next_run_at": "2026-12-02T08:00:00-05:00",
+      "last_run_at": "2026-12-01T08:02:31.588308-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -54,14 +54,14 @@
       "attach_to_session": true,
       "timezone": "America/New_York",
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T08:00:00-05:00",
-        "dispatched_at": "2026-11-30T08:00:53.589142-05:00",
-        "lateness_seconds": 53.6,
+        "scheduled_at": "2026-12-01T08:00:00-05:00",
+        "dispatched_at": "2026-12-01T08:00:01.118455-05:00",
+        "lateness_seconds": 1.1,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "0496070e5855450cba699eeb33c66036"
+        "cb1a7bc6197d414d81b7026926a77666"
       ]
     },
     {
@@ -127,7 +127,115 @@
       "canonical_completions": [
         "d83ca13f5ec145e88a20bcae65f226f3"
       ]
+    },
+    {
+      "id": "84f80faa0483",
+      "name": "Apple APNs Certificate Renewal 30-Day Alert",
+      "prompt": "This is the 30-day action reminder for the Apple Push Notification service (APNs) certificate renewal for ManageEngine Endpoint Central MDM (Account: drighter@sb-llc.com).\nThe certificate will expire on January 13, 2027 at 08:32 AM.\nLoad the manageengine-apns-renewal-assistant skill and trigger the renewal process:\n1. Direct the technician to download the Vendor-Signed CSR from Endpoint Central (Enrollment -> APNs Certificate -> Renew).\n2. Direct the user to identity.apple.com/pushcert to sign in with drighter@sb-llc.com and click 'Renew' (NEVER 'Create a Certificate').\n3. Upload the resulting .pem file to Endpoint Central to extend validity through January 2028.",
+      "skills": [
+        "manageengine-apns-renewal-assistant"
+      ],
+      "skill": "manageengine-apns-renewal-assistant",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "once",
+        "run_at": "2026-12-14T09:00:00-05:00",
+        "display": "once at 2026-12-14 09:00"
+      },
+      "schedule_display": "once at 2026-12-14 09:00",
+      "repeat": {
+        "times": 1,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-01T11:23:54.867516-05:00",
+      "next_run_at": "2026-12-14T09:00:00-05:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "origin",
+      "origin": {
+        "platform": "local",
+        "chat_id": "local-8159c2c46f1cd2ab9831341f05c08d9b37f27a418db638bddf16f9079c969a1c",
+        "chat_name": null,
+        "thread_id": null,
+        "user_id": "sid:S-1-12-1-3094185524-1277805205-3767180694-3694723171",
+        "scope_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null,
+      "attach_to_session": true,
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "6fdf2be2fb7b",
+      "name": "Apple APNs Certificate Renewal 14-Day Final Warning",
+      "prompt": "URGENT: 14 days remaining before the Apple Push Notification service (APNs) certificate expires on January 13, 2027!\nIf not renewed, all managed macOS and iOS endpoints will lose MDM communication and require manual re-enrollment.\nLoad manageengine-apns-renewal-assistant and execute the renewal steps immediately with the admin.",
+      "skills": [
+        "manageengine-apns-renewal-assistant"
+      ],
+      "skill": "manageengine-apns-renewal-assistant",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "once",
+        "run_at": "2026-12-30T09:00:00-05:00",
+        "display": "once at 2026-12-30 09:00"
+      },
+      "schedule_display": "once at 2026-12-30 09:00",
+      "repeat": {
+        "times": 1,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-01T11:23:55.193465-05:00",
+      "next_run_at": "2026-12-30T09:00:00-05:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "origin",
+      "origin": {
+        "platform": "local",
+        "chat_id": "local-8159c2c46f1cd2ab9831341f05c08d9b37f27a418db638bddf16f9079c969a1c",
+        "chat_name": null,
+        "thread_id": null,
+        "user_id": "sid:S-1-12-1-3094185524-1277805205-3767180694-3694723171",
+        "scope_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null,
+      "attach_to_session": true,
+      "timezone": "America/New_York"
     }
   ],
-  "updated_at": "2026-11-30T08:04:41.333371-05:00"
+  "updated_at": "2026-12-01T11:23:55.403353-05:00"
 }
