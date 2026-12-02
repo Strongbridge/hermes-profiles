@@ -9,7 +9,7 @@ model:
     project_id: project-mgt-report
     region: global
   provider: vertex
-_config_version: 52
+_config_version: 56
 fallback_model:
   provider: nous
   model: upstage/solar-mini4:free

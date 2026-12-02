@@ -90,20 +90,20 @@
       "schedule_display": "every weekday at 12:30pm",
       "repeat": {
         "times": null,
-        "completed": 53
+        "completed": 54
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T07:10:02.286452-04:00",
-      "next_run_at": "2026-12-02T12:30:00-05:00",
-      "last_run_at": "2026-12-01T12:42:05.206013-05:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: ⚠️ No reply: the turn stopped while a tool result was still pending and the model produced no follow-up text. Send `continue` to let it summarize.",
+      "next_run_at": "2026-12-03T12:30:00-05:00",
+      "last_run_at": "2026-12-02T13:01:48.006661-05:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "failure_streak": 1,
+      "failure_streak": 0,
       "deliver": "origin",
       "origin": {
         "platform": "slack",
@@ -116,10 +116,10 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-01T12:30:00-05:00",
-        "dispatched_at": "2026-12-01T12:30:53.768448-05:00",
-        "lateness_seconds": 53.8,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-02T12:30:00-05:00",
+        "dispatched_at": "2026-12-02T12:55:34.506536-05:00",
+        "lateness_seconds": 1534.5,
+        "kind": "late"
       },
       "fire_claim": null,
       "last_failure": {
@@ -127,7 +127,7 @@
         "detail": "RuntimeError: ⚠️ No reply: the turn stopped while a tool result was still pending and the model produced no follow-up text. Send `continue` to let it summarize."
       },
       "canonical_completions": [
-        "5e61c7e590594295bb969fb00abc8753"
+        "3e5b27f0d1064d0f8b09b24d26c23c68"
       ]
     },
     {
@@ -261,5 +261,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-02T08:11:13.094197-05:00"
+  "updated_at": "2026-12-02T13:01:48.942281-05:00"
 }

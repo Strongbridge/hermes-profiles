@@ -70,7 +70,7 @@ runtime:
 
 gateway:
   multiplex_profiles: true
-_config_version: 52
+_config_version: 56
 command_allowlist:
   - access to Hermes secrets (Windows path)
   - script execution via -e/-c flag
