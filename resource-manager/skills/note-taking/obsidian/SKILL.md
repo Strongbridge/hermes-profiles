@@ -66,3 +66,10 @@ Use `patch` for focused note changes when the current content gives you stable c
 ## Wikilinks
 
 Obsidian links notes with `[[Note Name]]` syntax. When creating notes, use these to link related content.
+
+## SharePoint Integration
+If access to SharePoint files is needed, use the Azure Entra ID App Registration credentials:
+- **Endpoints:** `https://login.microsoftonline.com/{TENANT_ID}/oauth2/v2.0/token`
+- **Scope:** `https://graph.microsoft.com/.default`
+- **Flow:** Client Credentials (OAuth 2.0).
+- **Tooling:** Use `requests` to acquire a bearer token, then `GET` requests to `https://graph.microsoft.com/v1.0/` for drive discovery and file streaming.
