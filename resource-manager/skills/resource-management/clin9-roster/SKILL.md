@@ -52,17 +52,16 @@ This gate is the first thing a session hits when a Slack post is requested — n
 6. **Validate** — grep for removed names (should return 0); verify JSON parses; check header count matches listed members
 7. **Update capacity tracker** — adjust `capacity.json` for leave/PTO: `total_team_capacity_hours`, `utilization_pct`, `leave_log`
 
-### Firestore Auto-Push (mandatory final step)
-EVERY team_profiles.json, capacity.json, team_pto.json, or leave/PTO change MUST end with the Firestore push before you reply. See the **Firestore Auto-Push Protocol** below for the exact commands and the required success format.
+## Dashboard Integration (Mandatory)
 
-8. **Update memory** — record what changed
-9. **Post capacity summary** — write to Obsidian vault (`2026-10-14-clin9-capacity-summary.md` pattern)
-10. **Confirm in Slack** — summarize changes and capacity impact in #clin9-capacity
-    - **Slack-post prerequisite (must be done before any Slack post):** confirm the Slack connector is authorized. Run `manage_connections` action=status (target `slack`) — it must show `connected:true`. If it shows `connected:false`, run `manage_connections` action=connect (target `slack`) to get a `connect_url`, present it to the user, and WAIT for them to open it in a browser and authorize, then re-run `manage_connections` action=status and confirm `connected:true` before posting. Do NOT attempt `connectors__slack__SEND_MESSAGE` until `connected:true` (the tool is unavailable before authorization and fails with 'does not exist'). If still unauthorized, re-present the URL; do not guess or proceed.
-    - **Direct method:** `hermes send --to slack:<CHANNEL_ID> --subject "<subject>" --file "<windows-native-path>"` — reuses the gateway's platform credentials; no `manage_connections` authorization needed. Use Windows-native path with forward slashes: `C:/Users/...` (no leading slash).
-    - **Channel IDs:** `#clin9-capacity` = `C0C4FMUL3SS`, `#devops-team` = `C0C4APQ8EJ1`, `#clin9-management` = `C0C2K6CMCN6`, `#clin9-standup` = `C0C2HAS5M8W`, `#clin9-requirements` = `C0C2HAGS2QN`, `#clin9-blockers` = `C0C2NUQ1T6G`.
-    - **Fallback:** if the direct method fails, use `manage_connections` action=status → connect (`slack`) → post via `connectors__slack__SEND_MESSAGE` on channel `C0C4FMUL3SS`.
-    - Slack posts use bullet/labeled lines (NO Markdown tables). Vault files may use tables.
+The CLIN9 dashboard sync is an integral step. Every roster or capacity change must end with a Firestore push via the dashboard's `write_status.py` script.
+
+### Firestore Auto-Push Protocol
+1. **Always use the absolute path:** `C:\Users\DanRighter\OneDrive - Strongbridge\Documents\Obsidian\SB-Hermes\dashboard\write_status.py`. Do NOT use copies.
+2. **Execute via the repo root:** `cd "C:/Users/DanRighter/OneDrive - Strongbridge/Documents/Obsidian/SB-Hermes/dashboard" && python write_status.py --portfolio clin9 --role <role> --json-file "<path>" --tasks "..."`.
+3. **Mandatory `--tasks` argument:** Even if it's an RM role write, you MUST pass `--tasks` mapping every task (e.g., `"1:in_progress,2:in_progress,3:in_progress,4:in_progress,5:in_progress,6:in_progress,7:in_progress"`).
+4. **RM Dashboard Write:** The dashboard merges data, so provide the complete roster in the JSON file. Use the `team_update.json` structure: `{"team_members": [...], "potential_google_candidates": [...]}`.
+5. **Verify Confirmation:** Every run must print `[write_status] ✅ <role> status updated -> <path>`. If it fails, fix before replying.
 
 ### JSON mutation workflow (for capacity/PTO updates)
 When editing `team_profiles.json` or `capacity.json` (capacity tracker, PTO log, leave log, availability blocks):

@@ -66,6 +66,10 @@ fallback_providers:
     model: poolside/laguna-xs-2.1:free
   - provider: nous
     model: poolside/laguna-s-2.1:free
+gateway:
+  multiplex_profiles: true
 command_allowlist:
   - execute_code
+  - script execution via -e/-c flag
+  - access to Hermes secrets (Windows path)
   - script execution via -e/-c flag

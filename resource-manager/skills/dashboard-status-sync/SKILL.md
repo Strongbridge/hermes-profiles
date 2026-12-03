@@ -33,16 +33,14 @@ C:/Users/DanRighter/OneDrive - Strongbridge/Documents/Obsidian/SB-Hermes/dashboa
 
 Always serve the dashboard via HTTP: `python3 -m http.server 8080` from the `dashboard/` directory, then open `http://127.0.0.1:8080/index.html`.
 
-## Dashboard write_status.py (RUNTIME SCRIPT)
+## RM Role Dashboard Write (Mandatory Workflow)
 
-Use the dashboard's own `write_status.py` — **do NOT use local copies anywhere else in the file system**.
+When performing RM role updates, you must use the absolute path `C:\Users\DanRighter\OneDrive - Strongbridge\Documents\Obsidian\SB-Hermes\dashboard\write_status.py` and pass the mandatory `--tasks` argument even if not technically used by the RM role.
 
 ```bash
 cd "C:/Users/DanRighter/OneDrive - Strongbridge/Documents/Obsidian/SB-Hermes/dashboard"
-python write_status.py --portfolio clin9 --role rm --json-file "data/team_update.json" --tasks "1:pass,2:in_progress,3:in_progress,4:in_progress,5:in_progress,6:in_progress,7:in_progress" --notes "..."
+python write_status.py --portfolio clin9 --role rm --json-file "data/team_update.json" --tasks "1:in_progress,2:in_progress,3:in_progress,4:in_progress,5:in_progress,6:in_progress,7:in_progress"
 ```
-
-**Required:** `--tasks` must map out every single task in the sprint (use `--tasks "1:pass,2:in_progress,..."` at minimum). The pipeline enforces this on every RM write.
 
 **Required flags for every RM dashboard write:**
 - `--portfolio clin9` (default portfolio)
