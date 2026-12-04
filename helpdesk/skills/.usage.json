@@ -70,13 +70,13 @@
     "first_seen_at": null,
     "last_patched_at": "2026-11-18T14:36:51.790586+00:00",
     "last_reused_patch_generation": 3,
-    "last_used_at": "2026-11-27T14:00:57.555100+00:00",
+    "last_used_at": "2026-12-04T14:00:06.130615+00:00",
     "last_viewed_at": "2026-11-18T14:36:41.299237+00:00",
     "patch_count": 3,
     "patch_generation": 3,
     "pinned": false,
     "state": "active",
-    "use_count": 3,
+    "use_count": 4,
     "view_count": 1
   },
   "teams-meeting-pipeline": {

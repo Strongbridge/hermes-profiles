@@ -73,7 +73,14 @@ When editing `team_profiles.json` or `capacity.json` (capacity tracker, PTO log,
 
 - **Markdown reports can also be externally modified.** The weekly capacity summary (`2026-10-14-clin9-capacity-summary.md`) may receive new sections from other agents or updates between your reads. Re-read before patching and confirm the section you intend to edit exists exactly as expected.
 
-## Capacity & Availability Updates
+## SharePoint Integration
+
+The `DOT FRA DevOps Onboarding - Master File.xlsx` resides in SharePoint at:
+`https://strongbridgecorp.sharepoint.com/sites/FRADevOps/Shared%20Documents/03%20Deliverables/Weekly%20Onboarding/DOT%20FRA%20DevOps%20Onboarding%20-%20Master%20File.xlsx`
+
+- **Authentication:** Authenticate via Python using the `AZURE_TENANT_ID`, `AZURE_CLIENT_ID`, and `AZURE_CLIENT_SECRET` (the `load_dotenv` call in Python is required to pull these into `os.environ` from the `.env` file).
+- **In-place updates:** Updates must be done in-place. Either use the `xlsx` skill to edit the local OneDrive-synced copy (which auto-propagates to SharePoint), or perform direct Graph API `PUT` requests to the SharePoint file ID (`016TXKW6VPQXCDC6AUU5CZBUNG4D4AIJX7`). Never replace the file with a newly uploaded version.
+- **Data Integrity:** Only edit the specific cell range or row identified. Use `pandas` for bulk ingestion and `xlsx` tool scripts for structural changes.
 
 When a team member reports OOO, reduced capacity, or sick leave:
 
@@ -275,7 +282,9 @@ If a critical resource shortage threatens a project deadline:
 - **Verify weekday and holidays before recording PTO** — every leave entry must carry `day_of_week` and `hours_lost`, since capacity math is exact: a standard day = 8h, a federal holiday drops the whole day. E.g., no federal holiday falls in March, so Mar 18, 2027 is a full 8h day. Always check the weekday before logging hours.
 - **Multi-range PTO & Federal Holiday Gaps** — When processing PTO requests with non-contiguous date ranges or spanning federal holidays (e.g. Nov 6–10 & 12–13 bridging Veterans Day on Nov 11), break the leave into distinct `team_pto.json` entries per contiguous range, exclude federal holidays from PTO hours lost (0 PTO hours consumed on federal holidays), and explicitly document the holiday bridge in `sprint_impact` and calendar views.
 - **Multi-day PTO Spanning Weekends** — When a PTO date range spans a weekend (e.g., May 13–17 spanning Thursday to Monday), exclude weekend days (0h lost) from PTO hour calculations so that total workdays match requested PTO (e.g., 3 workdays = 24h). Log each workday explicitly in `leave_entries`, `resource_capacity.json`, and calendar views while skipping weekend dates.
-- **Data files live in the Obsidian vault, not the Hermes profile dir** — the roster and capacity JSONs live at `C:\Users\DanRighter\OneDrive - Strongbridge\Documents\Obsidian\SB-Hermes\dashboard\data\`; checking the Hermes profile `data/` folder returns nothing. Verify the vault path before reading.
+- **Direct SharePoint Access:** The Resource Manager has direct read/write API access to the SharePoint Master File using Azure service principal credentials (stored in the `.env` file). Use this to pull/push data in-place without manual syncing.
+- **Python-based Excel Editing:** Use the `xlsx` skill for editing the master file to preserve formatting, formulas, and native Excel structures.
+- **Master File Integrity:** Never replace the SharePoint file with a new file. Use in-place updates (Microsoft Graph API PUT or local `xlsx` tool edits on the local sync folder that propagates to the cloud) to maintain existing version history and file IDs.
 
 - **Slack vs. Vault formatting** — Markdown tables render in Obsidian but are NOT supported in Slack; use bullet lists or labeled lines for Slack posts
 - **Single source of truth for calendar/summary files** — the running team calendar lives at the vault root (e.g. `team/Calendar/CLIN9 Team Calendar.md`). Weekly capacity summary Markdown reports live in `dashboard/data/` following the existing naming pattern (e.g. `2026-11-12-clin9-capacity-summary.md`). Tracker JSONs (`capacity.json`, `team_profiles.json`, `team_pto.json`) and the live dashboard state (`resource_capacity.json`) live in `dashboard/data/`; do not mirror a Markdown summary into two places, or the two copies drift apart.

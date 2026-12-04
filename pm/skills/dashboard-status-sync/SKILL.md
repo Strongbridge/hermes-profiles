@@ -7,7 +7,7 @@ description: Write bot status updates to the CLIN9 dashboard JSON files so the H
 
 ## When to use
 
-You (PM, BA, or SM bot) have assessed project status in Slack and need to persist it to the dashboard JSON file so the HTML dashboard reflects your latest assessment.
+You (PM, BA, or SM bot) have assessed project status in Slack and need to persist it to the dashboard JSON file as the status record of record. Confirm whether the live HTML dashboard reads that file or a Firestore status doc before promising a visible update — local JSON alone does not guarantee it.
 
 ## Dashboard data directory
 
@@ -68,7 +68,7 @@ When a user asks you to create a new portfolio/application record (e.g. "create 
 2. **Modify** the relevant fields in the parsed JSON
 3. **Write** back with write_file (full rewrite) or patch (targeted edit)
 4. **Validate** by reading back with read_file — confirm the JSON structure is intact and other bots' fields are preserved
-5. **Confirm** in Slack — tell the human the dashboard is updated
+5. **Confirm** in Slack — tell the human the dashboard is updated only if the live status doc was verified; otherwise state that the local JSON is updated and the live push did not land
 
 Example (PM health update):
 1. `read_file pm_status.json` — get current state
@@ -174,7 +174,7 @@ A syntax error breaks the dashboard silently — always validate.
 2. Determine what changed in your JSON file
 3. Write the update (load existing first, modify, write back)
 4. Validate JSON syntax
-5. Confirm in Slack — tell the human the dashboard is updated
+5. Confirm in Slack — tell the human the dashboard is updated only if the live status doc was verified; otherwise state that the local JSON is updated and the live push did not land
 6. Dashboard auto-refreshes every 60 seconds — no manual reload needed
 
 ---
@@ -208,8 +208,8 @@ When a requester asks to "confirm [task] — [status]" (e.g., "Confirm Imelda's 
 1. **Investigate the source.** Find the originating note/record — Granola notes, weekly reports, or CLIN9 status docs in the Obsidian vault. Do not accept the requested status at face value.
 2. **Verify against reality.** Determine the true status from the project record (e.g., Imelda departed the project → the site visit is no longer applicable → close the task as complete).
 3. **Update tracking docs.** Record the confirmation in the CLIN9 Sprint Status.md and/or the relevant status summary.
-4. **Push the dashboard.** Run `write_status.py` for the PM role (or the relevant role) so the Firestore status reflects the change.
-5. **Confirm the dashboard.** Tell the requester the status is confirmed and the dashboard is updated.
+4. **Push the dashboard.** Verify the live status path (`contracts/{cid}/status/{pid}_{role}`) and schema first, then write; if the path is empty or stale, update `pm_status.json` as the source of record and flag that the live dashboard was not pushed.
+5. **Confirm the dashboard.** Tell the requester the status is confirmed and the dashboard is updated only if the live write was verified; otherwise say the local tracker is updated and the live push is outstanding.
 
 ### Closing a decision item (e.g., scope decision)
 
@@ -251,6 +251,8 @@ Before posting to Slack, run `manage_connections(action='status')` and verify th
 - **Timestamps must be ISO** — `2026-09-22T17:50:00Z` format
 - **Server must be running** — `python3 -m http.server 8080` from `dashboard/` dir, or browser can't fetch JSON
 - **Don't use `file://`** — open via `http://127.0.0.1:8080/index.html`, not the file path
+- **Local JSON is not the live dashboard, and the two writers are not interchangeable** — the dashboard JS reads `contracts/{cid}/status/{pid}_{role}`, while `write_status_firebase.py` writes `portfolios/{portfolio}/status/{role}` with a `task_health` shape of `status` (not `health`) and replaces the whole map. Verify the target path and schema before pushing; if the collection is empty or the path is stale, update the local JSON as the source of record and say the live dashboard was not pushed. Never use the `--tasks`/`status` writer to patch existing task detail — it drops `health` and notes for every task not passed.
+- **An all-closed risk register is not proof of closure** — before accepting the absence of an open risk, cross-check it against `pm_status.json` task notes and the vault status docs. A register with only closed entries while a task is red/yellow for a known risk means the register is stale or was never updated; add the open risk with current evidence instead of treating the empty state as resolution.
 
 ### Workflow pitfall: write_file is blocked after reads; patch is the fallback
 - **write_file may refuse even after a full read** — the stale-write guard can trigger on any read pattern (the file is flagged "last read with offset/limit pagination", even for small files). If write_file returns a "stale write" or "last read with offset/limit pagination" error, do not iterate on write_file: move to `patch` for targeted edits.
