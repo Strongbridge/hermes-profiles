@@ -54,14 +54,14 @@
     "first_seen_at": null,
     "last_patched_at": "2026-12-01T18:24:06.760839+00:00",
     "last_reused_patch_generation": 13,
-    "last_used_at": "2026-12-06T13:00:59.089152+00:00",
-    "last_viewed_at": "2026-12-06T13:00:59.042250+00:00",
+    "last_used_at": "2026-12-07T13:01:30.450772+00:00",
+    "last_viewed_at": "2026-12-07T13:01:30.374135+00:00",
     "patch_count": 13,
     "patch_generation": 13,
     "pinned": false,
     "state": "active",
-    "use_count": 36,
-    "view_count": 17
+    "use_count": 39,
+    "view_count": 19
   },
   "manageengine-friday-patch-remediation": {
     "archived_at": null,

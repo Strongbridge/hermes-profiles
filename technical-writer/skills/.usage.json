@@ -86,13 +86,13 @@
     "first_seen_at": null,
     "last_patched_at": "2026-11-20T14:05:02.725378+00:00",
     "last_reused_patch_generation": 2,
-    "last_used_at": "2026-11-30T13:01:03.010751+00:00",
+    "last_used_at": "2026-12-07T13:00:55.551313+00:00",
     "last_viewed_at": "2026-11-20T14:04:54.629949+00:00",
     "patch_count": 2,
     "patch_generation": 2,
     "pinned": false,
     "state": "active",
-    "use_count": 7,
+    "use_count": 8,
     "view_count": 2
   },
   "strongbridge-policy-creator": {
@@ -118,13 +118,13 @@
     "first_seen_at": null,
     "last_patched_at": "2026-11-25T16:14:54.188061+00:00",
     "last_reused_patch_generation": 5,
-    "last_used_at": "2026-12-06T13:30:55.025334+00:00",
-    "last_viewed_at": "2026-12-06T13:30:54.969806+00:00",
+    "last_used_at": "2026-12-07T14:05:18.378324+00:00",
+    "last_viewed_at": "2026-12-07T14:05:18.297997+00:00",
     "patch_count": 5,
     "patch_generation": 5,
     "pinned": false,
     "state": "active",
-    "use_count": 49,
-    "view_count": 41
+    "use_count": 52,
+    "view_count": 43
   }
 }

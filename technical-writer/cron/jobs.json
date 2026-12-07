@@ -23,15 +23,15 @@
       "schedule_display": "30 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 32
+        "completed": 33
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-04T13:53:22.876795-05:00",
-      "next_run_at": "2026-12-07T08:30:00-05:00",
-      "last_run_at": "2026-12-06T08:33:09.898224-05:00",
+      "next_run_at": "2026-12-08T08:30:00-05:00",
+      "last_run_at": "2026-12-07T08:35:12.083451-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -50,14 +50,14 @@
       "enabled_toolsets": null,
       "workdir": "C:\\Users\\DanRighter\\OneDrive - Strongbridge\\Documents\\Obsidian\\SB-Hermes",
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T08:30:00-05:00",
-        "dispatched_at": "2026-12-06T08:30:39.540032-05:00",
-        "lateness_seconds": 39.5,
+        "scheduled_at": "2026-12-07T08:30:00-05:00",
+        "dispatched_at": "2026-12-07T08:30:39.639152-05:00",
+        "lateness_seconds": 39.6,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "ffd3c3d12b45464d8598e7637f47f830"
+        "6f0594a2d10f4ade80bce11b30488293"
       ]
     },
     {
@@ -85,15 +85,15 @@
       "schedule_display": "0 8 * * 1",
       "repeat": {
         "times": null,
-        "completed": 3
+        "completed": 4
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-10T10:22:22.911464-05:00",
-      "next_run_at": "2026-12-07T08:00:00-05:00",
-      "last_run_at": "2026-11-30T08:08:10.547578-05:00",
+      "next_run_at": "2026-12-14T08:00:00-05:00",
+      "last_run_at": "2026-12-07T08:08:00.957710-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -113,12 +113,12 @@
       "workdir": "C:\\Users\\DanRighter\\OneDrive - Strongbridge\\Documents\\Obsidian\\SB-Hermes",
       "fire_claim": null,
       "canonical_completions": [
-        "661a2df8ca424d888d4af65b8dedcda6"
+        "8802df883d8541c297f2171aeb638f8c"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T08:00:00-05:00",
-        "dispatched_at": "2026-11-30T08:00:54.572450-05:00",
-        "lateness_seconds": 54.6,
+        "scheduled_at": "2026-12-07T08:00:00-05:00",
+        "dispatched_at": "2026-12-07T08:00:40.688062-05:00",
+        "lateness_seconds": 40.7,
         "kind": "on_time"
       }
     },
@@ -147,15 +147,15 @@
       "schedule_display": "0 9 * * 1",
       "repeat": {
         "times": null,
-        "completed": 3
+        "completed": 4
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-10T10:55:51.948810-05:00",
-      "next_run_at": "2026-12-07T09:00:00-05:00",
-      "last_run_at": "2026-11-30T09:05:44.584470-05:00",
+      "next_run_at": "2026-12-14T09:00:00-05:00",
+      "last_run_at": "2026-12-07T09:08:55.214710-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -175,12 +175,12 @@
       "workdir": "C:\\Users\\DanRighter\\OneDrive - Strongbridge\\Documents\\Obsidian\\SB-Hermes",
       "fire_claim": null,
       "canonical_completions": [
-        "d4972400b2df40a094d1dd1318533f89"
+        "81cedabfdee443ed928b58f63d5ff061"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T09:00:00-05:00",
-        "dispatched_at": "2026-11-30T09:00:53.892157-05:00",
-        "lateness_seconds": 53.9,
+        "scheduled_at": "2026-12-07T09:00:00-05:00",
+        "dispatched_at": "2026-12-07T09:00:39.732713-05:00",
+        "lateness_seconds": 39.7,
         "kind": "on_time"
       }
     },
@@ -209,15 +209,15 @@
       "schedule_display": "0 8 * * 1",
       "repeat": {
         "times": null,
-        "completed": 1
+        "completed": 2
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T11:14:33.038270-05:00",
-      "next_run_at": "2026-12-07T08:00:00-05:00",
-      "last_run_at": "2026-11-30T08:01:03.716310-05:00",
+      "next_run_at": "2026-12-14T08:00:00-05:00",
+      "last_run_at": "2026-12-07T08:00:53.820970-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -236,16 +236,16 @@
       "enabled_toolsets": null,
       "workdir": "C:\\Users\\DanRighter\\OneDrive - Strongbridge\\Documents\\Obsidian\\SB-Hermes",
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T08:00:00-05:00",
-        "dispatched_at": "2026-11-30T08:00:54.572450-05:00",
-        "lateness_seconds": 54.6,
+        "scheduled_at": "2026-12-07T08:00:00-05:00",
+        "dispatched_at": "2026-12-07T08:00:40.688062-05:00",
+        "lateness_seconds": 40.7,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "026eecbd33d2450b8b407928c5fdb4a2"
+        "270c629ad0844906b43cb4138ac2e228"
       ]
     }
   ],
-  "updated_at": "2026-12-06T08:33:09.920451-05:00"
+  "updated_at": "2026-12-07T09:08:58.075005-05:00"
 }
