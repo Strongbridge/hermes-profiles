@@ -11,3 +11,9 @@ fallback_model:
 onboarding:
   seen:
     profile_build_offered: true
+plugins:
+  enabled:
+    - hermes-mobile-app-connector
+  disabled: []
+_default_plugins_installed:
+  - hermes-mobile-app-connector

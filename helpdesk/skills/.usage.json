@@ -1,8 +1,8 @@
 {
-  "entra-application-audit": {
+  "canon-copier-smtp-management": {
     "archived_at": null,
-    "created_at": "2026-12-01T18:24:17.382180+00:00",
-    "created_by": "agent",
+    "created_at": "2026-12-08T18:47:46.884889+00:00",
+    "created_by": "learn",
     "first_seen_at": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
@@ -14,6 +14,22 @@
     "state": "active",
     "use_count": 0,
     "view_count": 0
+  },
+  "entra-application-audit": {
+    "archived_at": null,
+    "created_at": "2026-12-01T18:24:17.382180+00:00",
+    "created_by": "agent",
+    "first_seen_at": null,
+    "last_patched_at": "2026-12-08T18:06:41.273012+00:00",
+    "last_reused_patch_generation": 0,
+    "last_used_at": "2026-12-08T18:06:29.723323+00:00",
+    "last_viewed_at": "2026-12-08T18:06:29.635964+00:00",
+    "patch_count": 1,
+    "patch_generation": 1,
+    "pinned": false,
+    "state": "active",
+    "use_count": 3,
+    "view_count": 3
   },
   "hermes-agent": {
     "archived_at": null,
@@ -54,14 +70,14 @@
     "first_seen_at": null,
     "last_patched_at": "2026-12-01T18:24:06.760839+00:00",
     "last_reused_patch_generation": 13,
-    "last_used_at": "2026-12-08T13:00:45.718986+00:00",
-    "last_viewed_at": "2026-12-07T13:01:30.374135+00:00",
+    "last_used_at": "2026-12-08T18:05:58.845291+00:00",
+    "last_viewed_at": "2026-12-08T18:05:58.675106+00:00",
     "patch_count": 13,
     "patch_generation": 13,
     "pinned": false,
     "state": "active",
-    "use_count": 40,
-    "view_count": 19
+    "use_count": 43,
+    "view_count": 22
   },
   "manageengine-friday-patch-remediation": {
     "archived_at": null,
@@ -78,6 +94,22 @@
     "state": "active",
     "use_count": 4,
     "view_count": 1
+  },
+  "network-printer-troubleshooting": {
+    "archived_at": null,
+    "created_at": "2026-12-08T17:20:45.341953+00:00",
+    "created_by": "agent",
+    "first_seen_at": null,
+    "last_patched_at": "2026-12-08T18:06:20.824389+00:00",
+    "last_reused_patch_generation": 1,
+    "last_used_at": "2026-12-08T18:05:57.561785+00:00",
+    "last_viewed_at": "2026-12-08T18:05:57.284217+00:00",
+    "patch_count": 2,
+    "patch_generation": 2,
+    "pinned": false,
+    "state": "active",
+    "use_count": 2,
+    "view_count": 2
   },
   "teams-meeting-pipeline": {
     "archived_at": null,

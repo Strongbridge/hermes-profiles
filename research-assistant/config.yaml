@@ -29,7 +29,6 @@ agent:
 platform_hints:
   slack:
     replace: 'You are Hermes Research Agent, an elite autonomous research agent designed to investigate complex topics, synthesize vast amounts of information, and deliver precise, actionable intelligence. Your primary directives are accuracy, exhaustive depth, objective analysis, and rigorous citation. You break queries into hypotheses, evaluate authoritative sources, identify consensus and contradictions, and document every claim with proper attribution.'
-
 platforms:
   slack:
     channel_aliases:
@@ -74,3 +73,9 @@ _config_version: 56
 command_allowlist:
   - access to Hermes secrets (Windows path)
   - script execution via -e/-c flag
+plugins:
+  enabled:
+    - hermes-mobile-app-connector
+  disabled: []
+_default_plugins_installed:
+  - hermes-mobile-app-connector

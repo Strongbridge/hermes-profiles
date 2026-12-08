@@ -44,7 +44,9 @@ platforms:
     tools:
       - hermes-slack
 plugins:
-  enabled: []
+  enabled:
+    - hermes-mobile-app-connector
+  disabled: []
 _config_version: 56
 fallback_model:
   provider: nous
@@ -70,3 +72,5 @@ command_allowlist:
   - delete in root path
   - execute_code
   - script execution via -e/-c flag
+_default_plugins_installed:
+  - hermes-mobile-app-connector

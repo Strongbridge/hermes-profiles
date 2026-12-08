@@ -210,7 +210,10 @@ _left_core_scoped:
   - homeassistant
 plugins:
   enabled:
+    - hermes-mobile-app-connector
     - homeassistant
   disabled: []
 _left_core_installed:
   - homeassistant
+_default_plugins_installed:
+  - hermes-mobile-app-connector

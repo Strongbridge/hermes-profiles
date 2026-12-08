@@ -33,3 +33,9 @@ fallback_providers:
 command_allowlist:
   - access to Hermes secrets (Windows path)
   - script execution via -e/-c flag
+plugins:
+  enabled:
+    - hermes-mobile-app-connector
+  disabled: []
+_default_plugins_installed:
+  - hermes-mobile-app-connector
