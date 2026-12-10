@@ -1,9 +1,9 @@
 {
-  "last_report_path": "C:\\Users\\DanRighter\\AppData\\Local\\hermes\\profiles\\dashboard-developer\\logs\\curator\\20261203-202650",
-  "last_run_at": "2026-12-03T20:26:50.457667+00:00",
-  "last_run_duration_seconds": 1.713931,
+  "last_report_path": "C:\\Users\\DanRighter\\AppData\\Local\\hermes\\profiles\\dashboard-developer\\logs\\curator\\20261210-204913",
+  "last_run_at": "2026-12-10T20:49:13.914470+00:00",
+  "last_run_duration_seconds": 4.66278,
   "last_run_summary": "auto: no changes; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": null,
   "paused": false,
-  "run_count": 9
+  "run_count": 10
 }
