@@ -118,13 +118,13 @@
     "first_seen_at": null,
     "last_patched_at": "2026-11-25T16:14:54.188061+00:00",
     "last_reused_patch_generation": 5,
-    "last_used_at": "2026-12-11T13:31:43.151767+00:00",
-    "last_viewed_at": "2026-12-11T13:31:43.043404+00:00",
+    "last_used_at": "2026-12-12T13:31:25.972080+00:00",
+    "last_viewed_at": "2026-12-12T13:31:25.936053+00:00",
     "patch_count": 5,
     "patch_generation": 5,
     "pinned": false,
     "state": "active",
-    "use_count": 56,
-    "view_count": 47
+    "use_count": 57,
+    "view_count": 48
   }
 }
