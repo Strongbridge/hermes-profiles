@@ -25,15 +25,15 @@
       "schedule_display": "every day at 8am",
       "repeat": {
         "times": null,
-        "completed": 26
+        "completed": 27
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-17T10:50:45.886006-05:00",
-      "next_run_at": "2026-12-14T08:00:00-05:00",
-      "last_run_at": "2026-12-13T08:02:47.715734-05:00",
+      "next_run_at": "2026-12-15T08:00:00-05:00",
+      "last_run_at": "2026-12-14T08:03:35.838384-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -54,14 +54,14 @@
       "attach_to_session": true,
       "timezone": "America/New_York",
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T08:00:00-05:00",
-        "dispatched_at": "2026-12-13T08:00:30.645995-05:00",
+        "scheduled_at": "2026-12-14T08:00:00-05:00",
+        "dispatched_at": "2026-12-14T08:00:30.564327-05:00",
         "lateness_seconds": 30.6,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "d0344df38b304df8827d7fdc3c0fdf40"
+        "aa187d5ba88c4c72afdce9f45f541f69"
       ]
     },
     {
@@ -153,16 +153,16 @@
       "schedule_display": "once at 2026-12-14 09:00",
       "repeat": {
         "times": 1,
-        "completed": 0
+        "completed": 1
       },
-      "enabled": true,
-      "state": "scheduled",
+      "enabled": false,
+      "state": "completed",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-01T11:23:54.867516-05:00",
-      "next_run_at": "2026-12-14T09:00:00-05:00",
-      "last_run_at": null,
-      "last_status": null,
+      "next_run_at": null,
+      "last_run_at": "2026-12-14T09:02:27.269401-05:00",
+      "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
@@ -180,7 +180,12 @@
       "enabled_toolsets": null,
       "workdir": null,
       "attach_to_session": true,
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "run_claim": null,
+      "fire_claim": null,
+      "canonical_completions": [
+        "3f1947af9aba42c699bb485d7fb2538b"
+      ]
     },
     {
       "id": "6fdf2be2fb7b",
@@ -237,5 +242,5 @@
       "timezone": "America/New_York"
     }
   ],
-  "updated_at": "2026-12-13T08:02:59.430562-05:00"
+  "updated_at": "2026-12-14T09:02:31.304261-05:00"
 }
