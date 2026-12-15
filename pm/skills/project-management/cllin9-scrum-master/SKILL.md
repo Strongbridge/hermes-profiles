@@ -277,6 +277,10 @@ When the vault is near capacity:
 - Link ticket IDs to existing vault notes.
 - Link to related topics (e.g., existing finding notes).
 
+### Recognition and shoutouts
+
+When a standup or retro includes a peer shoutout, delivery win, or customer commendation, capture it as a kudos record through `dashboard-status-sync` (Accolades & Kudos). Use a named recipient, the actual giver, a specific CUI-safe message, and the recognition category. Do not put recognition in `task_progress` or `blockers`; those are status fields.
+
 ---
 
 ## ADO Data Input & Capacity Formats

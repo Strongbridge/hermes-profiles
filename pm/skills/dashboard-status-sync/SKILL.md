@@ -1,13 +1,13 @@
 ---
 name: dashboard-status-sync
-description: Write bot status updates to the CLIN9 dashboard JSON files so the HTML dashboard stays current.
+description: Write CLIN9 dashboard status and kudos records.
 ---
 
 # Dashboard Status Sync
 
 ## When to use
 
-You (PM, BA, or SM bot) have assessed project status in Slack and need to persist it to the dashboard JSON file as the status record of record. Confirm whether the live HTML dashboard reads that file or a Firestore status doc before promising a visible update — local JSON alone does not guarantee it.
+You (PM, BA, or SM bot) have assessed project status in Slack and need to persist it to the dashboard JSON file as the status record of record. Confirm whether the live HTML dashboard reads that file or a Firestore status doc before promising a visible update — local JSON alone does not guarantee it. Also use this skill when someone asks where to send project kudos, or when a bot receives recognition to record.
 
 ## Dashboard data directory
 
@@ -112,6 +112,33 @@ python3 -c "import json; json.load(open('pm_status.json')); print('JSON OK')"
 A syntax error breaks the dashboard silently — always validate.
 
 ---
+
+## Accolades & Kudos (project recognition)
+
+Use when someone asks where to send kudos, or when a bot receives recognition to record. Kudos are a separate record from status: they belong in `contracts/{contract_id}/accolades` and roll up to `executive_rollups/{contract_id}`. Do not write them into `pm_status.json` task health or notes.
+
+### Routing
+- Team member: post in #clin9-management and the PM bot will ingest it, or use the dashboard's **+ Give Kudos** on the CLIN9 tab. Both paths write the same accolades collection; the requester does not need a third party.
+- Bot/CLI: `write_status.py --role kudos ...`, an embedded `accolades` array in a role payload, or `--kudos-file` with a batch.
+- Executive visibility: set `featured_for_exec` true for customer praise, major wins, or leadership-worthy recognition; set it false for minor internal-only shoutouts so the Executive Center is not cluttered.
+
+### Capture before writing
+1. Require a named recipient and a specific message. Do not accept "great job" or a generic team name as a substitute for an individual unless the recognition is explicitly team-level; ask for the person and the reason.
+2. Capture the actual giver (COR, customer, peer). Never let the record default to the bot or to "agent-kudos"; if the giver is unknown, ask.
+3. Pick one category: Customer Praise, Delivery Excellence, Teamwork, Innovation, Leadership, Above & Beyond.
+4. Use the recognition date. Default to today only when the date is unknown and the record says so.
+
+### Write and verify
+
+Use the CLI for a single accolade, `--kudos-file` for a batch, or an embedded `accolades` array in a role payload. The full flag matrix, canonical schema, and field limits are in `references/kudos-accolades.md`.
+
+Confirm the printed count. A count of 0 or a `Skipped accolade ... CUI/PII guardrail` line means the record was rejected — report that and do not tell anyone it was posted. The guardrail skips unsafe items silently, so exit status alone is not proof.
+
+### Pitfalls
+- **Keep messages under 500 characters and titles under 140.** The normalizer truncates both silently, so a long quote becomes a different record.
+- **Never include SSNs, raw CVE IDs (ISVI), private keys, GCP API keys, or sensitive client security findings.** The regex guard catches some patterns, not all sensitive security details; redact or paraphrase before sending.
+- **Do not write kudos to `pm_status.json`.** That file is task health; recognition belongs in the accolades collection. Mixing them pollutes health rollups and the dashboard status.
+- **Do not claim the Executive Center update from the write alone.** The script refreshes `executive_rollups/{contract_id}` and local `data/accolades.json`, but confirm the printed count; a silent skip means the rollup did not include the record.
 
 ## JSON schema templates
 

@@ -576,14 +576,14 @@
     "created_by": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-12-01T13:32:07.157026+00:00",
-    "last_viewed_at": "2026-12-01T13:32:07.098648+00:00",
+    "last_used_at": "2026-12-15T18:52:55.511493+00:00",
+    "last_viewed_at": "2026-12-15T18:52:55.458043+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 4,
-    "view_count": 4
+    "use_count": 5,
+    "view_count": 5
   },
   "node-inspect-debugger": {
     "archived_at": null,
@@ -803,14 +803,14 @@
     "created_by": null,
     "last_patched_at": "2026-11-18T21:54:42.457036+00:00",
     "last_reused_patch_generation": 5,
-    "last_used_at": "2026-12-11T19:17:05.138135+00:00",
-    "last_viewed_at": "2026-12-11T19:17:05.086462+00:00",
+    "last_used_at": "2026-12-15T16:31:19.558866+00:00",
+    "last_viewed_at": "2026-12-15T16:31:19.498475+00:00",
     "patch_count": 5,
     "patch_generation": 5,
     "pinned": false,
     "state": "active",
-    "use_count": 42,
-    "view_count": 42
+    "use_count": 43,
+    "view_count": 43
   },
   "simplify-code": {
     "archived_at": null,
