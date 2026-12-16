@@ -29,18 +29,22 @@ Use this skill when managing, troubleshooting, or rotating the Scan-to-Email (SM
 
 ### 1. In Microsoft 365 / Entra ID
 * Reset password or generate app-password for `copier@sb-llc.com` via Microsoft Graph `PATCH /v1.0/users/copier@sb-llc.com` (requires `User.ReadWrite.All`).
-* Set `passwordPolicies: "DisablePasswordExpiration"` on the `copier@sb-llc.com` service account so passwords do not expire periodically.
+* Set `passwordPolicies: "DisablePasswordExpiration"` on the `copier@sb-llc.com` service account so passwords do not expire periodically:
+  ```powershell
+  Set-MgUser -UserId "copier@sb-llc.com" -PasswordPolicies "DisablePasswordExpiration"
+  ```
 
 ### 2. In Canon Remote UI (Automated via CGI POST)
 * Form endpoint: `POST http://192.168.100.100/cgi/tx_email_ifax_edit.cgi`
+* Edit page URL: `http://192.168.100.100/tx_email_ifax_edit.html`
 * Requires logging in via `/checkLogin.cgi` with `System_Name` and `System_Pin` to acquire session cookie (`sessid`) and form token (`iToken`).
-* **Fields to update:**
+* **Field Mapping for Password Update:**
   * `i2152`: SMTP Username (`copier@sb-llc.com`)
   * `i2160`: Checkbox to Set Password (`1`)
   * `i2172`: SMTP Password (new password string)
   * `i2070`: Checkbox for POP password update if POP is enabled
   * `i2082`: POP Password
-* Click **Check SMTP Connection** via `submit` to test the new credentials before exiting.
+* Click **Check SMTP Connection** (`smtpButton`) via form submit to verify credentials before exiting.
 
 ---
 

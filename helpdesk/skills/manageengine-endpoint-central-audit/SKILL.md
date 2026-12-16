@@ -31,6 +31,7 @@ This skill executes daily, scheduled, or ad-hoc security compliance audits cover
      - **Recipients**: `cgrimaldi@sb-llc.com`, `drighter@sb-llc.com`, `memmanuel@sb-llc.com`, `cjackson@sb-llc.com`
      - **Requires Permission**: `Mail.Send` (Application permission with tenant admin consent) on the App Registration.
      - **Script**: `scripts/send_audit_email.py` (or Python script executed with native Windows path `C:/Users/...`).
+     - **Cron Failure Fallback / Resilience**: In automated cron executions, if the agent encounters an engine failure, timeout, or does not complete the post, the direct deterministic script `python3 "C:/Users/DanRighter/AppData/Local/hermes/profiles/helpdesk/scripts/send_audit_email.py"` can be executed directly as a standalone fallback command. It autonomously queries all telemetry, writes the Obsidian markdown archive, creates the SharePoint list item, and sends the HTML email via Graph API.
 
 3. **SharePoint List Submission Invariant & Exact Schema Mapping**:
    - **Site**: `https://strongbridgecorp.sharepoint.com/sites/StrongbridgeCorpIT` (Site ID: `strongbridgecorp.sharepoint.com,9369db06-8f56-4b02-a4bf-61377c1e2406,ecf99055-1cbc-4b28-a3a6-9ffa93b82fb1`).
