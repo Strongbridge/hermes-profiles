@@ -25,20 +25,20 @@
       "schedule_display": "every weekday at 8am",
       "repeat": {
         "times": null,
-        "completed": 64
+        "completed": 65
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T07:09:58.224598-04:00",
-      "next_run_at": "2026-12-17T08:00:00-05:00",
-      "last_run_at": "2026-12-16T08:06:49.883604-05:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: agent reported failure",
+      "next_run_at": "2026-12-18T08:00:00-05:00",
+      "last_run_at": "2026-12-17T08:21:05.788970-05:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "failure_streak": 1,
+      "failure_streak": 0,
       "deliver": "origin",
       "origin": {
         "platform": "slack",
@@ -51,9 +51,9 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T08:00:00-05:00",
-        "dispatched_at": "2026-12-16T08:00:41.702971-05:00",
-        "lateness_seconds": 41.7,
+        "scheduled_at": "2026-12-17T08:00:00-05:00",
+        "dispatched_at": "2026-12-17T08:00:53.827254-05:00",
+        "lateness_seconds": 53.8,
         "kind": "on_time"
       },
       "fire_claim": null,
@@ -62,7 +62,7 @@
         "detail": "RuntimeError: agent reported failure"
       },
       "canonical_completions": [
-        "40563b547e68454c8cb005d8d70452b7"
+        "957d6ca42bd248babaabbc992bed3bf4"
       ]
     },
     {
@@ -261,5 +261,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-16T16:48:33.082277-05:00"
+  "updated_at": "2026-12-17T08:21:08.626621-05:00"
 }

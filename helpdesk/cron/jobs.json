@@ -25,24 +25,24 @@
       "schedule_display": "every day at 8am",
       "repeat": {
         "times": null,
-        "completed": 29
+        "completed": 30
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-17T10:50:45.886006-05:00",
-      "next_run_at": "2026-12-17T08:00:00-05:00",
-      "last_run_at": "2026-12-16T08:06:48.774143-05:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: agent reported failure",
+      "next_run_at": "2026-12-18T08:00:00-05:00",
+      "last_run_at": "2026-12-17T08:02:37.237144-05:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-12-16T08:06:48.774143-05:00",
         "detail": "RuntimeError: agent reported failure"
       },
-      "failure_streak": 1,
+      "failure_streak": 0,
       "deliver": "origin",
       "origin": {
         "platform": "local",
@@ -57,14 +57,14 @@
       "attach_to_session": true,
       "timezone": "America/New_York",
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T08:00:00-05:00",
-        "dispatched_at": "2026-12-16T08:00:41.182770-05:00",
-        "lateness_seconds": 41.2,
+        "scheduled_at": "2026-12-17T08:00:00-05:00",
+        "dispatched_at": "2026-12-17T08:00:53.302650-05:00",
+        "lateness_seconds": 53.3,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "38fca301112e410cac18ca9b54730c30"
+        "f74555b0fbd947fd83c774a29721c535"
       ]
     },
     {
@@ -245,5 +245,5 @@
       "timezone": "America/New_York"
     }
   ],
-  "updated_at": "2026-12-16T08:06:48.953246-05:00"
+  "updated_at": "2026-12-17T08:02:46.402712-05:00"
 }
