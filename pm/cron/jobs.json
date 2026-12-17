@@ -155,15 +155,15 @@
       "schedule_display": "every weekday at 4:30pm",
       "repeat": {
         "times": null,
-        "completed": 63
+        "completed": 64
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T07:10:25.725429-04:00",
-      "next_run_at": "2026-12-16T16:30:00-05:00",
-      "last_run_at": "2026-12-15T16:53:06.178189-05:00",
+      "next_run_at": "2026-12-17T16:30:00-05:00",
+      "last_run_at": "2026-12-16T16:48:31.165044-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -181,9 +181,9 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-15T16:30:00-05:00",
-        "dispatched_at": "2026-12-15T16:30:41.283722-05:00",
-        "lateness_seconds": 41.3,
+        "scheduled_at": "2026-12-16T16:30:00-05:00",
+        "dispatched_at": "2026-12-16T16:30:53.406075-05:00",
+        "lateness_seconds": 53.4,
         "kind": "on_time"
       },
       "fire_claim": null,
@@ -192,7 +192,7 @@
         "detail": "RuntimeError: ⚠️ No reply: the turn stopped while a tool result was still pending and the model produced no follow-up text. Send `continue` to let it summarize."
       },
       "canonical_completions": [
-        "dc540fbbe2e5403b9e62a079706fde04"
+        "0ec01c633bf14a9fa1c3b12f11d87882"
       ]
     },
     {
@@ -261,5 +261,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-16T13:08:35.777405-05:00"
+  "updated_at": "2026-12-16T16:48:33.082277-05:00"
 }
