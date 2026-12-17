@@ -165,7 +165,7 @@
     "view_count": 0
   },
   "clin9-dashboard": {
-    "archived_at": null,
+    "archived_at": "2026-12-17T19:34:51.697734+00:00",
     "created_at": "2026-10-07T11:57:39.361419+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -176,7 +176,7 @@
     "patch_count": 2,
     "patch_generation": 2,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 4,
     "view_count": 4
   },

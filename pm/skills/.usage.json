@@ -245,14 +245,14 @@
     "created_by": null,
     "last_patched_at": "2026-12-15T16:37:02.912412+00:00",
     "last_reused_patch_generation": 19,
-    "last_used_at": "2026-12-15T17:08:18.090057+00:00",
-    "last_viewed_at": "2026-12-15T17:08:17.956452+00:00",
+    "last_used_at": "2026-12-17T17:31:12.551315+00:00",
+    "last_viewed_at": "2026-12-17T17:31:12.499465+00:00",
     "patch_count": 19,
     "patch_generation": 19,
     "pinned": false,
     "state": "active",
-    "use_count": 53,
-    "view_count": 53
+    "use_count": 54,
+    "view_count": 54
   },
   "design-md": {
     "archived_at": null,
