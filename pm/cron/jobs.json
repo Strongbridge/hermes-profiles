@@ -25,7 +25,7 @@
       "schedule_display": "every weekday at 8am",
       "repeat": {
         "times": null,
-        "completed": 65
+        "completed": 66
       },
       "enabled": true,
       "state": "scheduled",
@@ -33,7 +33,7 @@
       "paused_reason": null,
       "created_at": "2026-09-18T07:09:58.224598-04:00",
       "next_run_at": "2026-12-21T08:00:00-05:00",
-      "last_run_at": "2026-12-17T08:21:05.788970-05:00",
+      "last_run_at": "2026-12-18T09:09:05.957183-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -56,17 +56,15 @@
         "lateness_seconds": 3160.7,
         "kind": "late"
       },
-      "fire_claim": {
-        "at": "2026-12-18T08:55:42.803245-05:00",
-        "by": "Desktop-DRH4IKJ:21392:8b1b12b6618745d18213fab184ba8e89"
-      },
+      "fire_claim": null,
       "last_failure": {
         "at": "2026-12-16T08:06:49.883604-05:00",
         "detail": "RuntimeError: agent reported failure"
       },
       "canonical_completions": [
-        "957d6ca42bd248babaabbc992bed3bf4"
-      ]
+        "867b0ac67dd44d4592a2a1e9dd4c3680"
+      ],
+      "last_run_silent": false
     },
     {
       "id": "4b030bbb5934",
@@ -93,15 +91,15 @@
       "schedule_display": "every weekday at 12:30pm",
       "repeat": {
         "times": null,
-        "completed": 65
+        "completed": 66
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T07:10:02.286452-04:00",
-      "next_run_at": "2026-12-18T12:30:00-05:00",
-      "last_run_at": "2026-12-17T12:55:12.592677-05:00",
+      "next_run_at": "2026-12-21T12:30:00-05:00",
+      "last_run_at": "2026-12-18T12:39:09.748913-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -119,9 +117,9 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-17T12:30:00-05:00",
-        "dispatched_at": "2026-12-17T12:30:53.325877-05:00",
-        "lateness_seconds": 53.3,
+        "scheduled_at": "2026-12-18T12:30:00-05:00",
+        "dispatched_at": "2026-12-18T12:30:13.143774-05:00",
+        "lateness_seconds": 13.1,
         "kind": "on_time"
       },
       "fire_claim": null,
@@ -130,8 +128,9 @@
         "detail": "RuntimeError: ⚠️ No reply: the turn stopped while a tool result was still pending and the model produced no follow-up text. Send `continue` to let it summarize."
       },
       "canonical_completions": [
-        "88417f1d5cf44e69a771d0a40e17b1db"
-      ]
+        "eddf8e14500d4fb8b5e897e09fe78b94"
+      ],
+      "last_run_silent": false
     },
     {
       "id": "1050ac57c430",
@@ -264,5 +263,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-18T08:55:42.814434-05:00"
+  "updated_at": "2026-12-18T12:39:10.973871-05:00"
 }
