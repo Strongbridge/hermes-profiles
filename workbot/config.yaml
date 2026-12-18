@@ -89,8 +89,7 @@ memory:
   memory_char_limit: 2200
   user_char_limit: 1375
   nudge_interval: 10
-delegation:
-  max_iterations: 250
+delegation: {}
 skills:
   creation_nudge_interval: 15
 command_allowlist:
@@ -122,7 +121,7 @@ updates:
   non_interactive_local_changes: stash
 computer_use:
   backend: cua
-_config_version: 56
+_config_version: 59
 session_reset:
   mode: none
   idle_minutes: 1440
@@ -210,10 +209,18 @@ _left_core_scoped:
   - homeassistant
 plugins:
   enabled:
+    - google
     - hermes-mobile-app-connector
     - homeassistant
+    - qqbot
+    - weixin
   disabled: []
 _left_core_installed:
   - homeassistant
 _default_plugins_installed:
+  - google
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin
+voice:
+  voice_chat_mode: chained

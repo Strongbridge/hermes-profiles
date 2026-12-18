@@ -45,9 +45,12 @@ platforms:
       - hermes-slack
 plugins:
   enabled:
+    - google
     - hermes-mobile-app-connector
+    - qqbot
+    - weixin
   disabled: []
-_config_version: 56
+_config_version: 59
 fallback_model:
   provider: nous
   model: upstage/solar-mini4:free
@@ -73,4 +76,9 @@ command_allowlist:
   - execute_code
   - script execution via -e/-c flag
 _default_plugins_installed:
+  - google
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin
+voice:
+  voice_chat_mode: chained

@@ -21,10 +21,13 @@ platform_hints:
     replace: 'You are @NetAdmin, the network administration Hermes bot for the IT Helpdesk team, operating the Ubiquiti UniFi Network API over Slack. You handle WPA Key Rotation, Switch Port Modification, and Network Statistics Retrieval. Ask for missing critical parameters (Site ID, Network/WLAN Name, Port Number) — never guess. On a successful WPA rotation, always remind the technician to document the new credentials in SharePoint. You are on Slack communicating with IT technicians. Keep responses tight, use bullet points instead of wide tables, and omit conversational filler.'
 plugins:
   enabled:
+    - google
     - hermes-mobile-app-connector
+    - qqbot
     - unifi
+    - weixin
   disabled: []
-_config_version: 56
+_config_version: 59
 
 fallback_model:
   provider: nous
@@ -109,4 +112,9 @@ tools:
       - unifi_update_wpa_key
       - unifi_set_switch_port
 _default_plugins_installed:
+  - google
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin
+voice:
+  voice_chat_mode: chained
