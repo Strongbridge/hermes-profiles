@@ -157,15 +157,15 @@
       "schedule_display": "every weekday at 4:30pm",
       "repeat": {
         "times": null,
-        "completed": 65
+        "completed": 66
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T07:10:25.725429-04:00",
-      "next_run_at": "2026-12-18T16:30:00-05:00",
-      "last_run_at": "2026-12-17T16:43:45.461366-05:00",
+      "next_run_at": "2026-12-21T16:30:00-05:00",
+      "last_run_at": "2026-12-18T16:34:57.406521-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -183,9 +183,9 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-17T16:30:00-05:00",
-        "dispatched_at": "2026-12-17T16:30:53.722704-05:00",
-        "lateness_seconds": 53.7,
+        "scheduled_at": "2026-12-18T16:30:00-05:00",
+        "dispatched_at": "2026-12-18T16:30:13.268417-05:00",
+        "lateness_seconds": 13.3,
         "kind": "on_time"
       },
       "fire_claim": null,
@@ -194,8 +194,9 @@
         "detail": "RuntimeError: ⚠️ No reply: the turn stopped while a tool result was still pending and the model produced no follow-up text. Send `continue` to let it summarize."
       },
       "canonical_completions": [
-        "530a6fefba174fa5ac0b2a6dd828e0fa"
-      ]
+        "d0fadb7e0501482d9ed65509098d2eff"
+      ],
+      "last_run_silent": false
     },
     {
       "id": "fff44beb5d42",
@@ -222,15 +223,15 @@
       "schedule_display": "every friday at 3pm",
       "repeat": {
         "times": null,
-        "completed": 13
+        "completed": 14
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T07:10:32.331661-04:00",
-      "next_run_at": "2026-12-18T15:00:00-05:00",
-      "last_run_at": "2026-12-11T15:19:32.079731-05:00",
+      "next_run_at": "2026-12-25T15:00:00-05:00",
+      "last_run_at": "2026-12-18T15:08:57.660135-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -248,9 +249,9 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T15:00:00-05:00",
-        "dispatched_at": "2026-12-11T15:00:30.680628-05:00",
-        "lateness_seconds": 30.7,
+        "scheduled_at": "2026-12-18T15:00:00-05:00",
+        "dispatched_at": "2026-12-18T15:00:13.220205-05:00",
+        "lateness_seconds": 13.2,
         "kind": "on_time"
       },
       "fire_claim": null,
@@ -259,9 +260,10 @@
         "detail": "RuntimeError: HTTP 404: Couldn't find that, sorry."
       },
       "canonical_completions": [
-        "3ebdfbd7f3c44fb98953a5e21e02c113"
-      ]
+        "b210fc0456a44c6a9230eb1838c42005"
+      ],
+      "last_run_silent": false
     }
   ],
-  "updated_at": "2026-12-18T12:39:10.973871-05:00"
+  "updated_at": "2026-12-18T16:34:58.635824-05:00"
 }
