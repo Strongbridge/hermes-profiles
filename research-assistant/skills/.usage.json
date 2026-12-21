@@ -6,13 +6,13 @@
     "first_seen_at": null,
     "last_patched_at": "2026-11-10T14:58:09.486526+00:00",
     "last_reused_patch_generation": 7,
-    "last_used_at": "2026-12-14T12:00:39.651178+00:00",
+    "last_used_at": "2026-12-21T12:00:15.843246+00:00",
     "last_viewed_at": "2026-11-20T14:51:41.897214+00:00",
     "patch_count": 7,
     "patch_generation": 7,
     "pinned": false,
     "state": "active",
-    "use_count": 12,
+    "use_count": 13,
     "view_count": 6
   },
   "hermes-agent-skill-authoring": {
@@ -38,13 +38,13 @@
     "first_seen_at": null,
     "last_patched_at": "2026-10-26T12:21:01.404102+00:00",
     "last_reused_patch_generation": 1,
-    "last_used_at": "2026-12-14T12:00:41.429190+00:00",
+    "last_used_at": "2026-12-21T12:00:15.985074+00:00",
     "last_viewed_at": "2026-10-26T12:20:52.576338+00:00",
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
     "state": "active",
-    "use_count": 14,
+    "use_count": 16,
     "view_count": 2
   },
   "strongbridge-hardware-evaluator": {
@@ -54,13 +54,13 @@
     "first_seen_at": null,
     "last_patched_at": "2026-11-25T19:56:36.114045+00:00",
     "last_reused_patch_generation": 3,
-    "last_used_at": "2026-12-14T12:00:38.654666+00:00",
+    "last_used_at": "2026-12-21T12:00:14.822197+00:00",
     "last_viewed_at": "2026-11-25T19:56:13.791570+00:00",
     "patch_count": 3,
     "patch_generation": 3,
     "pinned": false,
     "state": "active",
-    "use_count": 10,
+    "use_count": 11,
     "view_count": 4
   },
   "strongbridge-proposal-builder": {
