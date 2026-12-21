@@ -201,10 +201,10 @@ When a work item is completed (e.g., "Personnel Reviews" — 17 team member revi
 
 When a stakeholder asks for the status of a CLIN9 item (a task, a new work item, a deliverable), use this lookup workflow:
 
-1. **Disambiguate the term.** CLIN9 acronyms are ambiguous ("ATS" = "ATS Single Audit Change Request", a new work item). Search the vault for the term (`search_files` pattern: `<term>`) before answering — the project record is the source of truth, never an assumption.
+1. **Disambiguate the term and its contract.** CLIN9 acronyms are ambiguous. "ATS" resolves to the Audit Tracking System / Single Audit work, which is confirmed **O&M WIS portfolio work, not a CLIN9 task** — it is not a CLIN9 task line and has no CLIN9 task key. Search the vault for the term (`search_files` pattern: `<term>`) and read the CLIN9 status docs before answering; the project record is the source of truth, never an assumption.
 2. **Check the dashboard data file first.** `dashboard/data/pm_status.json` (read via read_file) is the authoritative status roll-up and the source the Firestore dashboard reads. Verify the item's health there before asserting anything.
 3. **Read the CLIN9 status docs.** `clin9_daily_brief.md`, `CLIN9-Status-Update-*.md`, and `CLIN9 Sprint Status.md` carry the narrative, open questions, and pending confirmations (e.g., "mapping to a CLIN9 task pending confirmation with drighter").
-4. **Check baseline-vs-actual task keys.** The `task_health` object in pm_status.json is keyed by task number and is NOT limited to the baseline 7 tasks. New or task-line items appear as their own keys (e.g., `"8"` → ATS Single Audit Change Request). If the item is not a baseline task, report it as a new work item under its parent task line, with its owner, health, and any open mapping/confirmation question.
+4. **Check baseline-vs-actual task keys.** The `task_health` object in pm_status.json is keyed by task number and is NOT limited to the baseline 7 tasks; genuine CLIN9 work items can appear as their own keys. If the item is not a baseline task, confirm it belongs to CLIN9 before reporting it as a new CLIN9 work item. If the record shows another contract or portfolio owns it (ATS is confirmed O&M WIS), report the routing — owning portfolio, owner, and any open question — instead of inventing a CLIN9 task key.
 
 ### Status value map (task_health / overall)
 - **green** — on track / complete / pass / resolved
@@ -213,7 +213,7 @@ When a stakeholder asks for the status of a CLIN9 item (a task, a new work item,
 - **gray** — pending / not yet scheduled / awaiting authorization
 
 ### Pitfalls
-- **Do not answer from a 7-task-centric assumption.** The baseline is 7 tasks, but the tracker now has 8+ (see `task_health` keys). A **task 8** may exist and be at risk, not missing.
+- **Do not answer from a 7-task-centric assumption.** The tracker may carry keys beyond 7 for genuine CLIN9 work items — but a key's presence is not proof the item is CLIN9. Verify the item's contract/portfolio ownership before treating it as task health; a non-CLIN9 item (ATS is O&M WIS) must be reported as a routing note, not a CLIN9 status.
 - **Do not answer from memory.** Read `dashboard/data/pm_status.json` and the vault docs before asserting a status — statuses change and the file is the source of record.
 
 ---

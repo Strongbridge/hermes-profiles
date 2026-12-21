@@ -210,20 +210,22 @@ Confirm the printed count. A count of 0 or a `Skipped accolade ... CUI/PII guard
 
 When a team member posts that work is beginning (e.g., "Arsene is beginning work on X"), run this branch before touching any health value:
 
-1. **Do not accept the report at face value.** Find the originating record — ADO/CLIN9 status docs, weekly reports, or CLIN9 Sprint Status.md — and confirm the work actually exists.
-2. **Map it.** Check the baseline 7-task structure (Task 1–7: PMT, Track Inspection POC, MCIA RCA, Visualizer, RSAC, Quiet Zone, SharePoint). If the item matches a task, update that task entry. If not, record it as a **new task**.
-3. **Set the health.** A new commencing item is at minimum `yellow` (unmapped, not yet productive). Do not mark `green` until it maps and shows delivered value.
-4. **Record it.** Add a `task_health` entry (and a note) in `pm_status.json`, and a matching section in `CLIN9 Sprint Status.md`. Refresh `last_updated` and `updated_by`.
-5. **Flag for sign-off.** Tag @drighter (PM) to confirm or exclude the mapping. An unmapped item is a sign-off item, not a resolved health status.
-6. **Confirm in Slack.** Only if the Slack connector is `connected: true`; otherwise leave the update as a note and flag the posting gap.
+1. **Confirm CLIN9 ownership before anything else.** Search the vault for the item's record and establish whether it is CLIN9 work (task 1–7 or a CLIN9 task-line item) or another contract's or portfolio's work. An FYI or announcement in a CLIN9 channel is not evidence of CLIN9 scope. If the record shows another owner — the Audit Tracking System is confirmed O&M WIS portfolio work — stop: do not add a CLIN9 `task_health` entry. Record the routing in the owning portfolio's tracker and flag it to the PM for sign-off.
+2. **Do not accept the report at face value.** Find the originating record — ADO/CLIN9 status docs, weekly reports, or CLIN9 Sprint Status.md — and confirm the work actually exists.
+3. **Map it.** Check the baseline 7-task structure (Task 1–7: PMT, Track Inspection POC, MCIA RCA, Visualizer, RSAC, Quiet Zone, SharePoint). If the item matches a task, update that task entry. If it is genuine CLIN9 work with no match, record it as a **new task**.
+4. **Set the health.** A new commencing item is at minimum `yellow` (unmapped, not yet productive). Do not mark `green` until it maps and shows delivered value.
+5. **Record it.** Add a `task_health` entry (and a note) in `pm_status.json`, and a matching section in `CLIN9 Sprint Status.md`. Refresh `last_updated` and `updated_by`.
+6. **Flag for sign-off.** Tag @drighter (PM) to confirm or exclude the mapping. An unmapped item is a sign-off item, not a resolved health status.
+7. **Confirm in Slack.** Only if the Slack connector is `connected: true`; otherwise leave the update as a note and flag the posting gap.
 
 | New item in baseline? | Starting health | Action |
 |---------------------|----------------|--------|
 | Yes (task 1–7) | green / yellow / red | Update that task's entry only |
-| No | yellow | Add a new task entry + flag mapping to PM |
+| No, but CLIN9 work | yellow | Add a new task entry + flag mapping to PM |
+| No, and not CLIN9 (other contract/portfolio) | — | Do not create a CLIN9 task entry; route to the owning portfolio's tracker and flag the PM |
 
 ### Pitfalls
-- **Verify the work item's mapping to the baseline 7-task structure before recording health.** A team member's report of new work is a proposal, not a confirmed status — check the baseline 7-task structure first.
+- **Verify the work item's mapping to the baseline 7-task structure before recording health — and verify it is CLIN9 work at all.** A team member's or stakeholder's report of new work is a proposal, not a confirmed status; an FYI in a CLIN9 channel is not evidence of CLIN9 scope. Check the baseline 7-task structure and the item's contract/portfolio ownership first.
 - **Record a new item at yellow until its mapping is confirmed.** An unmapped item cannot be `green` until it is validated against the baseline structure.
 
 ---
