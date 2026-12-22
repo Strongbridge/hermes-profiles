@@ -1,16 +1,7 @@
 ---
 name: cllin9-scrum-master
-version: 1.4.0
-description: >
-  Help the single Scrum Master who runs all 7 CLIN9 task teams at
-  Strongbridge FRADevOps. Covers Azure DevOps work tracking
-  (boards, sprints, queries, delivery plans), staggered ceremony
-  cadence across 7 concurrent teams, PM-level status roll-ups,
-  cross-task blockers, BA and QA sharing conflicts, calculated sprint
-  health heuristics, SLA escalation matrices, Definition of Ready rules,
-  mid-sprint reviews, standardized ADO input formats, and anti-pattern coaching.
-  Designed for the PM (Dan Righter) to oversee all 7 tasks and for 
-  the scrum master to keep all 7 teams moving without losing control.
+version: 1.5.0
+description: "Run 7 CLIN9 task teams: ADO, ceremonies, blockers, filings."
 category: project-management
 author: Dan Righter
 created: 2026-09
@@ -301,6 +292,12 @@ When a stakeholder posts an action list and asks to place it under a project:
 - **Do not invent a task key to make the item fit the seven-task structure.** Unmapped work is a mapping decision for the PM, not a formatting choice.
 
 Templates: `templates/action-register.md` — starter skeleton for a new register; copy it and replace the bracketed fields.
+
+---
+
+### Change Request Filing
+
+When a task manager or stakeholder says "file this under <project>" for a change request or ticket, route it to the project's existing home and update its status log. See [references/change-request-filing.md](references/change-request-filing.md) for the full procedure, filing-note skeleton, and pitfalls. When a change is rejected, treat it as a follow-up action first: read the change ticket's own note for the reason before replying, then route the gating action to its named owner with a target date. A rejection is usually a required next step, not a denial of the request.
 
 ---
 
