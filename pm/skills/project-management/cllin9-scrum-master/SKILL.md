@@ -1,6 +1,6 @@
 ---
 name: cllin9-scrum-master
-version: 1.3.0
+version: 1.4.0
 description: >
   Help the single Scrum Master who runs all 7 CLIN9 task teams at
   Strongbridge FRADevOps. Covers Azure DevOps work tracking
@@ -280,6 +280,27 @@ When the vault is near capacity:
 ### Recognition and shoutouts
 
 When a standup or retro includes a peer shoutout, delivery win, or customer commendation, capture it as a kudos record through `dashboard-status-sync` (Accolades & Kudos). Use a named recipient, the actual giver, a specific CUI-safe message, and the recognition category. Do not put recognition in `task_progress` or `blockers`; those are status fields.
+
+---
+
+## Action Item Capture & Project Filing
+
+When a stakeholder posts an action list and asks to place it under a project:
+
+1. **Find the project's home first.** Search the vault for an existing project folder before creating one (`search_files` pattern `<project name>`, target `files`; also list the likely parent folders). If a project folder exists, add the register there — never create a second home for the same work.
+2. **Create one register per workstream.** A new project gets `SB-Hermes/<Project Name>/` plus a single `<Workstream> - Action Items.md`. One-off documents follow the existing vault-root convention; multi-item workstreams get a folder.
+3. **Build the register from the source.** Carry every item the stakeholder named, with its owner and the gate that controls it. Status labels: `Open`, `Blocked pending <dependency>`, `Event-triggered`, `Closed`. If an item has no owner or no gate, record that gap rather than guessing.
+4. **Add critical omissions as labeled linked dependencies.** If a later note or meeting record shows an item on the critical path that the stakeholder's list omits, put it under a separate "Linked Dependencies" heading, mark its source, and ask the requester to confirm it belongs. Do not silently add it and do not silently drop it.
+5. **Keep it out of the task roll-up unless the PM confirms a mapping.** A handoff or transition workstream that spans tasks is a project record, not a `task_health` key. Do not create a dashboard tile or push a status for it; track it in the vault and flag the mapping question to the PM. A single new deliverable that is genuine CLIN9 work still gets a task entry at yellow per the new-item rule — the distinction is cross-task workstream versus one deliverable.
+6. **Verify the count before replying.** The register must account for every item the stakeholder named. A mismatch means something was dropped or invented; reconcile before confirming.
+
+### Pitfalls
+
+- **Do not treat "moved under the project" as a relink.** A chat thread or transcript is not a register; without owner, status, and gate the item rots like the message it came from.
+- **Do not duplicate the register in a second location.** One home per workstream; updates go there, and the vault remains the source of record.
+- **Do not invent a task key to make the item fit the seven-task structure.** Unmapped work is a mapping decision for the PM, not a formatting choice.
+
+Templates: `templates/action-register.md` — starter skeleton for a new register; copy it and replace the bracketed fields.
 
 ---
 
