@@ -27,7 +27,7 @@ plugins:
     - unifi
     - weixin
   disabled: []
-_config_version: 59
+_config_version: 61
 
 fallback_model:
   provider: nous

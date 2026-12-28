@@ -23,7 +23,7 @@ plugins:
     - qqbot
     - weixin
   disabled: []
-_config_version: 59
+_config_version: 61
 onboarding:
   seen:
     busy_input_prompt: true

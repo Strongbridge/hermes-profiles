@@ -30,7 +30,7 @@ plugins:
 onboarding:
   seen:
     busy_input_prompt: true
-_config_version: 59
+_config_version: 61
 platforms:
   slack:
     channel_aliases:

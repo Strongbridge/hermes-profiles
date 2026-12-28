@@ -28,15 +28,15 @@
       "schedule_display": "every monday 7am",
       "repeat": {
         "times": null,
-        "completed": 6
+        "completed": 7
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-10T09:59:30.138085-05:00",
-      "next_run_at": "2026-12-28T07:00:00-05:00",
-      "last_run_at": "2026-12-21T07:02:02.995836-05:00",
+      "next_run_at": "2027-01-04T07:00:00-05:00",
+      "last_run_at": "2026-12-28T08:17:24.229878-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -56,13 +56,13 @@
       "workdir": null,
       "fire_claim": null,
       "canonical_completions": [
-        "087668b85d164d2c88402fbb070b3b4d"
+        "ed0b800656ed41efbb9a869042df6b7b"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-21T07:00:00-05:00",
-        "dispatched_at": "2026-12-21T07:00:13.165110-05:00",
-        "lateness_seconds": 13.2,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-28T07:00:00-05:00",
+        "dispatched_at": "2026-12-28T07:59:13.629542-05:00",
+        "lateness_seconds": 3553.6,
+        "kind": "late"
       },
       "last_run_silent": false
     },
@@ -94,15 +94,15 @@
       "schedule_display": "every monday 7am",
       "repeat": {
         "times": null,
-        "completed": 6
+        "completed": 7
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-10T11:22:36.555122-05:00",
-      "next_run_at": "2026-12-28T07:00:00-05:00",
-      "last_run_at": "2026-12-21T07:01:46.954400-05:00",
+      "next_run_at": "2027-01-04T07:00:00-05:00",
+      "last_run_at": "2026-12-28T08:09:55.520695-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -122,16 +122,16 @@
       "workdir": null,
       "fire_claim": null,
       "canonical_completions": [
-        "bfe794ce2d134151bdb027a2f9b40a58"
+        "747a2508333044f49be7a9f100f2071e"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-21T07:00:00-05:00",
-        "dispatched_at": "2026-12-21T07:00:13.165110-05:00",
-        "lateness_seconds": 13.2,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-28T07:00:00-05:00",
+        "dispatched_at": "2026-12-28T07:59:13.629542-05:00",
+        "lateness_seconds": 3553.6,
+        "kind": "late"
       },
       "last_run_silent": false
     }
   ],
-  "updated_at": "2026-12-21T07:02:03.501535-05:00"
+  "updated_at": "2026-12-28T09:02:43.174672-05:00"
 }
