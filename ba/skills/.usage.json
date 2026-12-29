@@ -306,14 +306,14 @@
     "created_by": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": null,
-    "last_viewed_at": null,
+    "last_used_at": "2026-12-29T19:06:37.151277+00:00",
+    "last_viewed_at": "2026-12-29T19:06:37.151269+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 0,
-    "view_count": 0
+    "use_count": 1,
+    "view_count": 1
   },
   "docx": {
     "archived_at": null,
@@ -803,14 +803,14 @@
     "created_by": null,
     "last_patched_at": "2026-11-18T21:54:42.457036+00:00",
     "last_reused_patch_generation": 5,
-    "last_used_at": "2026-12-29T13:23:10.901578+00:00",
-    "last_viewed_at": "2026-12-29T13:23:10.901572+00:00",
+    "last_used_at": "2026-12-29T19:06:37.171042+00:00",
+    "last_viewed_at": "2026-12-29T19:06:37.171035+00:00",
     "patch_count": 5,
     "patch_generation": 5,
     "pinned": false,
     "state": "active",
-    "use_count": 58,
-    "view_count": 58
+    "use_count": 59,
+    "view_count": 59
   },
   "simplify-code": {
     "archived_at": null,
