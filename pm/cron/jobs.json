@@ -157,20 +157,20 @@
       "schedule_display": "every weekday at 4:30pm",
       "repeat": {
         "times": null,
-        "completed": 71
+        "completed": 72
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T07:10:25.725429-04:00",
-      "next_run_at": "2026-12-28T16:30:00-05:00",
-      "last_run_at": "2026-12-28T09:02:38.854508-05:00",
-      "last_status": "error",
-      "last_error": "interrupted",
+      "next_run_at": "2026-12-29T16:30:00-05:00",
+      "last_run_at": "2026-12-28T16:38:18.188407-05:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "failure_streak": 1,
+      "failure_streak": 0,
       "deliver": "origin",
       "origin": {
         "platform": "slack",
@@ -183,10 +183,10 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-25T16:30:00-05:00",
-        "dispatched_at": "2026-12-28T07:59:09.296366-05:00",
-        "lateness_seconds": 228549.3,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-28T16:30:00-05:00",
+        "dispatched_at": "2026-12-28T16:30:29.807381-05:00",
+        "lateness_seconds": 29.8,
+        "kind": "on_time"
       },
       "fire_claim": null,
       "last_failure": {
@@ -194,7 +194,7 @@
         "detail": "interrupted"
       },
       "canonical_completions": [
-        "0ac49bc557284511a449c9db26f60095"
+        "53ce03be83c449e794aa70bd3b40a7e8"
       ],
       "last_run_silent": false
     },
@@ -265,5 +265,5 @@
       "last_run_silent": false
     }
   ],
-  "updated_at": "2026-12-28T12:35:11.087330-05:00"
+  "updated_at": "2026-12-28T16:38:19.424100-05:00"
 }
