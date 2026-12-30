@@ -44,6 +44,7 @@ EXCLUDE_FILES = {
     "events.db",
 }
 
+
 def log(msg):
     timestamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     line = f"[{timestamp}] {msg}"
@@ -53,6 +54,7 @@ def log(msg):
             f.write(line + "\n")
     except Exception:
         pass
+
 
 def should_exclude(name):
     """Check if a file/dir name matches exclusion patterns."""
@@ -64,16 +66,17 @@ def should_exclude(name):
             return True
     return False
 
+
 def copy_profile(src_profile_dir: Path, dst_profile_dir: Path, is_default: bool = False):
     """Copy a profile's relevant files to the backup directory."""
     if not src_profile_dir.exists():
         log(f"SKIP {src_profile_dir.name}: source not found")
         return 0
-    
+
     dst_profile_dir.mkdir(parents=True, exist_ok=True)
     total_bytes = 0
     copied = []
-    
+
     # Direct files to copy
     direct_files = ["config.yaml", "SOUL.md"]
     for fname in direct_files:
@@ -83,9 +86,15 @@ def copy_profile(src_profile_dir: Path, dst_profile_dir: Path, is_default: bool 
             shutil.copy2(str(src), str(dst))
             copied.append(fname)
             total_bytes += src.stat().st_size
-    
+
     # Subdirectories to copy (skip EXCLUDE_DIRS — copying then deleting them
     # just wastes I/O and changes parent dir mtimes, forcing a full git rescan)
+    def _ignore_excluded(directory, names):
+        """Drop excluded names during copytree so secrets never land in backup."""
+        ignored = set(shutil.ignore_patterns('output', '*.db')(directory, names))
+        ignored.update(n for n in names if should_exclude(n))
+        return sorted(ignored)
+
     subdirs = ["skills", "cron", "platforms", "plans"]
     if is_default:
         # The default profile home contains the canonical profiles/ dir
@@ -97,7 +106,16 @@ def copy_profile(src_profile_dir: Path, dst_profile_dir: Path, is_default: bool 
             # Remove existing destination
             if dst_subdir.exists():
                 shutil.rmtree(str(dst_subdir))
-            shutil.copytree(str(src_subdir), str(dst_subdir), ignore=shutil.ignore_patterns('output', '*.db'))
+            shutil.copytree(str(src_subdir), str(dst_subdir), ignore=_ignore_excluded)
+            # Scrub any excluded leftovers already present in the destination
+            for root, dirs, files in os.walk(str(dst_subdir)):
+                for name in list(dirs) + list(files):
+                    if should_exclude(name):
+                        path = Path(root) / name
+                        if path.is_dir():
+                            shutil.rmtree(str(path))
+                        else:
+                            path.unlink()
             # Count what we copied
             for root, dirs, files in os.walk(str(dst_subdir)):
                 for f in files:
@@ -105,7 +123,7 @@ def copy_profile(src_profile_dir: Path, dst_profile_dir: Path, is_default: bool 
                     if not should_exclude(f):
                         total_bytes += fp.stat().st_size
             copied.append(f"{subdir}/")
-    
+
     # Remove excluded files/dirs from destination (including nested ones)
     for item in list(dst_profile_dir.iterdir()):
         if should_exclude(item.name):
@@ -113,9 +131,10 @@ def copy_profile(src_profile_dir: Path, dst_profile_dir: Path, is_default: bool 
                 shutil.rmtree(str(item))
             else:
                 item.unlink()
-    
+
     log(f"BACKED UP {src_profile_dir.name}: {copied} ({total_bytes/1024:.1f} KB)")
     return total_bytes
+
 
 def git_push():
     """Push changes to the remote repo."""
@@ -135,7 +154,7 @@ def git_push():
     if master_lock.exists():
         master_lock.unlink()
         log("Removed stale lock file: refs/heads/master.lock")
-    
+
     step = "git operation"
     try:
         step = "git add"
@@ -147,7 +166,7 @@ def git_push():
         if result.returncode != 0:
             log(f"git add failed: {result.stderr}")
             return False
-        
+
         # Check if there's anything to commit
         step = "git diff"
         result = subprocess.run(
@@ -158,7 +177,7 @@ def git_push():
         if result.returncode == 0:
             log("No changes to commit — skipping push")
             return True  # Nothing changed is still success
-        
+
         commit_msg = f"Automated backup: {datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}"
         step = "git commit"
         result = subprocess.run(
@@ -169,9 +188,9 @@ def git_push():
         if result.returncode != 0:
             log(f"git commit failed: {result.stderr}")
             return False
-        
+
         log(f"Committed: {commit_msg}")
-        
+
         step = "git push"
         result = subprocess.run(
             ["git", "push", "origin", "HEAD"],
@@ -181,7 +200,7 @@ def git_push():
         if result.returncode != 0:
             log(f"git push FAILED: {result.stderr}")
             return False
-        
+
         log(f"PUSHED to origin/master")
         return True
     except subprocess.TimeoutExpired:
@@ -198,13 +217,14 @@ def git_push():
         log(f"git push error: {type(e).__name__}: {e}")
         return False
 
+
 def main():
     log("=" * 60)
     log("Hermes Profile Backup Starting")
-    
+
     total_size = 0
     profiles_count = 0
-    
+
     for profile_name in PROFILES:
         is_default = (profile_name == "default")
         if is_default:
@@ -218,18 +238,19 @@ def main():
         total_size += size
         if size > 0 or (src.exists() and any(src.iterdir())):
             profiles_count += 1
-    
+
     log(f"Total: {profiles_count} profiles, {total_size/1024:.1f} KB copied")
-    
+
     # Push to GitHub
     success = git_push()
-    
+
     if success:
         log("Backup completed successfully")
         sys.exit(0)
     else:
         log("Backup completed with push issues — check log")
         sys.exit(1)
+
 
 if __name__ == "__main__":
     main()
