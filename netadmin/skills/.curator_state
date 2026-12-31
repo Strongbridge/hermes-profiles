@@ -1,9 +1,9 @@
 {
-  "last_report_path": "C:\\Users\\DanRighter\\AppData\\Local\\hermes\\profiles\\netadmin\\logs\\curator\\20261224-193635",
-  "last_run_at": "2026-12-24T19:36:35.402988+00:00",
-  "last_run_duration_seconds": 1.975834,
+  "last_report_path": "C:\\Users\\DanRighter\\AppData\\Local\\hermes\\profiles\\netadmin\\logs\\curator\\20261231-194014",
+  "last_run_at": "2026-12-31T19:40:14.266741+00:00",
+  "last_run_duration_seconds": 1.262335,
   "last_run_summary": "auto: no changes; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": null,
   "paused": false,
-  "run_count": 13
+  "run_count": 14
 }
