@@ -245,14 +245,14 @@
     "created_by": null,
     "last_patched_at": "2026-12-21T15:50:47.243066+00:00",
     "last_reused_patch_generation": 22,
-    "last_used_at": "2026-12-30T17:30:37.509882+00:00",
-    "last_viewed_at": "2026-12-30T17:30:37.509871+00:00",
+    "last_used_at": "2026-12-31T21:30:39.909682+00:00",
+    "last_viewed_at": "2026-12-31T21:30:39.909677+00:00",
     "patch_count": 22,
     "patch_generation": 22,
     "pinned": false,
     "state": "active",
-    "use_count": 70,
-    "view_count": 70
+    "use_count": 71,
+    "view_count": 71
   },
   "design-md": {
     "archived_at": null,
@@ -590,14 +590,14 @@
     "created_by": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-12-31T13:00:47.208582+00:00",
-    "last_viewed_at": "2026-12-31T13:00:47.208576+00:00",
+    "last_used_at": "2026-12-31T21:30:40.934576+00:00",
+    "last_viewed_at": "2026-12-31T21:30:40.934573+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 27,
-    "view_count": 27
+    "use_count": 28,
+    "view_count": 28
   },
   "opencode": {
     "archived_at": null,
